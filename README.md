@@ -4,7 +4,7 @@
 
 Click the download icon to bring up a small file panel, then drag files straight into an app or another folder.
 
-![GNOME Shell 42](https://img.shields.io/badge/GNOME-42-4a86cf)
+![GNOME Shell 42 and 46](https://img.shields.io/badge/GNOME-42%20%7C%2046-4a86cf)
 ![Session: X11](https://img.shields.io/badge/session-X11-555)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -22,7 +22,11 @@ Click the download icon to bring up a small file panel, then drag files straight
 
 ## Install
 
-Tested on **Ubuntu 22.04 · GNOME Shell 42 · X11**. Other GNOME versions and Wayland are not currently supported.
+Supports **GNOME Shell 42 and 46 on Linux/X11**, including Ubuntu 22.04 and
+Ubuntu 24.04. The installer detects your distribution, running GNOME version,
+session type, and GTK dependencies, then selects the matching extension.
+Other GNOME versions and Wayland are not currently supported; the installer
+stops before changing files or settings on unsupported systems.
 
 ```bash
 git clone https://github.com/benthebear93/download-shelf.git
@@ -32,7 +36,28 @@ cd download-shelf
 
 Requires GTK 3 and PyGObject (`python3-gi` and `gir1.2-gtk-3.0` on Ubuntu). No pip packages or root privileges are needed for installation.
 
-On first install, press **Alt+F2**, type `r`, and press **Enter** to reload GNOME Shell, or log out and back in. To update, pull the latest code and run the installer again.
+To check compatibility without installing, run `/usr/bin/python3 install.py --check`.
+Missing system packages are reported with installation guidance; they are not
+installed automatically. Run the installer as your normal desktop user, without `sudo`.
+
+After installation or an update, follow the installer's restart instructions:
+press **Alt+F2**, type `r`, and press **Enter** to reload GNOME Shell.
+If the command dialog does not open, save your work, choose **Log Out** from the
+system menu, and sign back in. The top-bar icon appears after GNOME loads the
+installed extension. If user extensions are disabled, turn them on in **Extensions**.
+
+## Update
+
+From your existing checkout:
+
+```bash
+git pull --ff-only
+/usr/bin/python3 install.py
+```
+
+The installer backs up the previous installation and preserves your other
+extensions. After upgrading from GNOME 42 to 46, run it again to install the
+matching extension, then restart GNOME Shell or log out and back in.
 
 ## Controls
 

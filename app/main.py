@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Download Shelf: a small native GTK file drag source for GNOME 42/X11."""
+"""Download Shelf: a small native GTK file drag source for GNOME 42/46 on X11."""
 from __future__ import annotations
 
 import argparse
