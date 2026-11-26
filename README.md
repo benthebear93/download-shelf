@@ -39,10 +39,14 @@ On first install, press **Alt+F2**, type `r`, and press **Enter** to reload GNOM
 | Action | Control |
 | --- | --- |
 | Open a file | Double-click or Enter |
-| Select multiple files | Ctrl/Shift + click |
+| Add/remove an individual file from the selection | Ctrl + click |
+| Select a range | Click the first file, then Shift + click the last |
+| Select all listed files | Ctrl+A with the file list focused |
 | Move selection to Trash | Trash button or Delete |
 | Search / open Downloads folder | Ctrl+F / Ctrl+O |
 | Clear search / close panel | Esc |
+
+**Drag the whole selection:** release Ctrl/Shift, then press and drag any highlighted file. Keep the mouse button held until you drop the group into an app or folder. Clicking and releasing a selected file first reduces the selection to that file.
 
 Files are sorted by modification time. Hidden files and unfinished downloads are omitted. Drag-and-drop behavior follows the receiving app; folder selections offer copy/link only. Deleted items can be restored from your file manager’s Trash.
 
