@@ -22,6 +22,8 @@ FILES = {
     "README.md": "README.md",
     "NOTICE.md": "NOTICE.md",
     "docs/DEVELOPMENT.md": "docs/DEVELOPMENT.md",
+    "docs/images/downloads-panel.png": "docs/images/downloads-panel.png",
+    "docs/images/drag-and-drop.png": "docs/images/drag-and-drop.png",
 }
 
 

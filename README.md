@@ -8,6 +8,13 @@ Click the download icon to bring up a small file panel, then drag files straight
 ![Session: X11](https://img.shields.io/badge/session-X11-555)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+<p align="center">
+  <img src="docs/images/downloads-panel.png" width="49%" alt="Illustrative Download Shelf panel with fictional sample filenames">
+  <img src="docs/images/drag-and-drop.png" width="49%" alt="Illustration of two selected files being dragged into an example folder">
+</p>
+
+*Illustrative demos with fictional filenames.*
+
 - Drag one or multiple files into other apps and folders.
 - Search by filename and double-click to open.
 - Move selected files and folders to Trash.
