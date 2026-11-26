@@ -1,0 +1,8 @@
+{
+  "uuid": "upperbar-downloads@local",
+  "name": "Download Shelf",
+  "description": "A compact Downloads panel with file drag-and-drop, multiple selection, quick opening, and move to Trash.",
+  "shell-version": ["42"],
+  "url": "https://github.com/benthebear93/download-shelf",
+  "version": 3
+}

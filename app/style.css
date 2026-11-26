@@ -1,0 +1,17 @@
+/* Native theme colors keep the panel readable in light and dark themes. */
+window.downloads { background-color: @theme_bg_color; }
+.downloads .surface { border: 1px solid alpha(@theme_fg_color, 0.12); }
+.downloads .header { padding: 18px 18px 12px; }
+.downloads .heading { font-size: 19px; font-weight: 700; }
+.downloads .subtitle { font-size: 11px; opacity: 0.6; }
+.downloads .icon-button { border-radius: 8px; padding: 7px; min-width: 20px; min-height: 20px; }
+.downloads .search { margin: 0 16px 12px; border-radius: 8px; min-height: 32px; }
+.downloads treeview { background-color: @theme_bg_color; border: none; }
+.downloads treeview.view:selected { background-color: alpha(@theme_selected_bg_color, 0.24); color: @theme_fg_color; }
+.downloads treeview.view:hover { background-color: alpha(@theme_fg_color, 0.045); }
+.downloads treeview.view:selected:hover { background-color: alpha(@theme_selected_bg_color, 0.30); }
+.downloads treeview.view { -GtkTreeView-horizontal-separator: 8; -GtkTreeView-vertical-separator: 4; }
+.downloads .footer { padding: 11px 18px; border-top: 1px solid alpha(@theme_fg_color, 0.08); }
+.downloads .hint { font-size: 11px; opacity: 0.65; }
+.downloads .empty { padding: 30px; }
+.downloads .error { color: @error_color; }
